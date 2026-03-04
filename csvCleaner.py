@@ -25,8 +25,8 @@ model_cols = [
     "Vel",
     "PXNorm",
     "PZNorm",
-    "pitchType",
-    "count"
+    "count",
+    "pitchResult",
 ]
 
 
